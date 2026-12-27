@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="Jeevan Elanthiraiyan - Cloud and DevOps">
+</p>
  Hey, I'm Jeevan!!
 
 Computer Science Student | Aspiring Cloud & DevOps Engineer
