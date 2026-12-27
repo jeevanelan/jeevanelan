@@ -34,6 +34,5 @@ Currently Focusing On
 
 - GitHub: [@jeevanelan](https://github.com/jeevanelan)
 
----
 
-*Learning by building. Improving by experimenting.*
+
