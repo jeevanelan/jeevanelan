@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Jeevan Elanthiraiyan">
+  <img src="./Jeevan%27s%20Cyber%20Terminal%20Banner.png" width="100%" alt="Jeevan Elanthiraiyan">
 </p>
  Hey, I'm Jeevan!!
 
