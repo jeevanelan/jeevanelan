@@ -1,16 +1,36 @@
-## Hi there 👋
+ Hey, I'm Jeevan!!
 
-<!--
-**jeevanelan/jeevanelan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student | Aspiring Cloud & DevOps Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science undergraduate interested in building reliable systems, automating workflows, and exploring cloud infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Technologies & Tools
+
+- Cloud: AWS, Google Cloud
+- DevOps: Docker, Jenkins, CI/CD
+- Version Control: Git, GitHub
+- Programming: Java, JavaScript
+- Web: HTML, CSS
+
+ Featured Projects
+
+- [NEXUS System Monitor](https://github.com/jeevanelan/nexus-system-monitor)
+- [Particle Universe](https://particle-universe-ten.vercel.app)
+- [Maven Regression Testing](https://github.com/jeevanelan/Maven-Regression-Testing)
+- [MISSION-YOU](https://github.com/jeevanelan/MISSION-YOU)
+
+Currently Focusing On
+
+- Cloud & DevOps Engineering
+- Docker and containerization
+- Jenkins and CI/CD pipelines
+- Linux and cloud infrastructure
+- Infrastructure automation
+
+ Connect
+
+- GitHub: [@jeevanelan](https://github.com/jeevanelan)
+
+---
+
+*Learning by building. Improving by experimenting.*
